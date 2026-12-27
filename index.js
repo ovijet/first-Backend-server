@@ -16,6 +16,10 @@ app.get("/about", (req, res) => {
   res.send("This is the about page");
 });
 
+app.get("/contact", (req, res) => {
+  res.send("This is the contact page");
+});
+
 app.get("/users", (req, res) => {
   res.send(users);
 });
